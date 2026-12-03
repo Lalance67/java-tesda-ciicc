@@ -1,5 +1,6 @@
+package chapter1;
 public class Toy {
-    String name;
+    public String name;
     String brand;
     double price;
     int quantity;
